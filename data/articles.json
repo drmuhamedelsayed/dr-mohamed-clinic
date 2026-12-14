@@ -1,0 +1,29 @@
+[
+  {
+    "id": "newborn-first-days",
+    "title_ar": "العناية بالطفل في الأيام الأولى",
+    "title_en": "Caring for your baby in the first days",
+    "category_ar": "حديثو الولادة",
+    "category_en": "Newborns",
+    "summary_ar": "إرشادات عامة للرضاعة والمتابعة والعلامات التي تستدعي استشارة الطبيب.",
+    "summary_en": "General guidance on feeding, follow-up and signs that need medical advice."
+  },
+  {
+    "id": "nutrition-first-two-years",
+    "title_ar": "التغذية السليمة في أول عامين",
+    "title_en": "Healthy nutrition in the first two years",
+    "category_ar": "التغذية",
+    "category_en": "Nutrition",
+    "summary_ar": "نظرة عامة على الرضاعة وإدخال الطعام التكميلي وفق عمر الطفل واستعداده.",
+    "summary_en": "An overview of breastfeeding and introducing complementary foods when developmentally ready."
+  },
+  {
+    "id": "allergy-assessment",
+    "title_ar": "متى نحتاج تقييم الحساسية؟",
+    "title_en": "When does a child need an allergy assessment?",
+    "category_ar": "الحساسية",
+    "category_en": "Allergy",
+    "summary_ar": "أعراض متكررة تستحق المناقشة مع الطبيب، وكيفية تسجيلها قبل الزيارة.",
+    "summary_en": "Recurring symptoms worth discussing with a doctor and how to track them before a visit."
+  }
+]
